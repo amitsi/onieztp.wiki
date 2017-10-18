@@ -1,4 +1,4 @@
-Welcome to the onieztp wiki! **This is a licensed tool for pluribus customers only!**
+ **This is a licensed tool for pluribus customers only!**
 
 **Chose any Linux Machine Preferably Ubuntu**
 
