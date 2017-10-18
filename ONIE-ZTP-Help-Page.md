@@ -1,10 +1,10 @@
 Welcome to the onieztp wiki! **This is a licensed tool for pluribus customers only!**
 
-**Chose any Linux Machine Preferably**
+**Chose any Linux Machine Preferably Ubuntu**
 
-Install Docker by following the guide here
+**Install Docker** 
 
-https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/
+apt-get update && apt-get install docker
 
 **Getting the Pluribus ONIE Install ZTP Docker Image**
 
